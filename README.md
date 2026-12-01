@@ -35,6 +35,8 @@
   ⚙️ Desenvolvimento de Software
 </p>
 
+
+
 <h2 align="left">🏆 Certificações</h2>
 
 <ul>
