@@ -41,17 +41,18 @@
 
 
 
+
 <h2 align="left">🏆 Certificações</h2>
 
 <ul>
-  <li><a href="certificados/Introducao_a_Ciberseguranca.pdf">Introdução à Cibersegurança</a></li>
-  <li><a href="certificados/CCNA_Introducao_as_Redes.pdf">CCNA: Introdução às Redes</a></li>
-  <li><a href="certificados/Fundamentos_do_Hardware_do_Computador.pdf">Fundamentos do Hardware do Computador</a></li>
-  <li><a href="certificados/Python_Essentials_1.pdf">Python Essentials 1</a></li>
-  <li><a href="certificados/Sensibilizacao_para_a_Seguranca_Digital.pdf">Sensibilização para a Segurança Digital</a></li>
+  <li><a href="certificados/PythonEssentials.pdf">Python Essentials 1</a></li>
+  <li><a href="certificados/ConexãoReal.pdf">Conexão real: Comunicação Não Violenta com empatia</a></li>
+  <li><a href="certificados/Ciber.pdf">Introdução à Cibersegurança</a></li>
+  <li><a href="certificados/FGV.pdf">Liderança na Era das Competências</a></li>
+  <li><a href="certificados/Hardware.pdf">Fundamentos do Hardware do Computador</a></li>
+  <li><a href="certificados/SegurançaDigital.pdf">Sensibilização para a Segurança Digital</a></li>
+  <li><a href="certificados/CNNA.pdf">CCNA: Introdução às Redes</a></li>
   <li><a href="certificados/JavaScript_Essentials_1.pdf">JavaScript Essentials 1</a></li>
-  <li><a href="certificados/Conexao_Real_Comunicacao_Nao_Violenta.pdf">Conexão real: Comunicação Não Violenta com empatia</a></li>
-  <li><a href="certificados/Lideranca_na_Era_das_Competencias.pdf">Liderança na Era das Competências</a></li>
 </ul>
 
 
