@@ -18,7 +18,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+
 </p>
 
 <h2 align="left">📚 Áreas de interesse</h2>
@@ -37,15 +37,20 @@
 
 
 
+
 <h2 align="left">🏆 Certificações</h2>
 
 <ul>
-  <li>Fundamentos do Python 1 — Abril/2026</li>
-  <li>Apresentação à Cibersegurança — Março/2026</li>
-  <li>CCNA: Introdução às Redes — Agosto/2026</li>
-  <li>Sensibilização para a Segurança Digital — Setembro/2026</li>
-  <li>Fundamentos do Hardware do Computador — Setembro/2026</li>
+  <li><a href="certificados/Introducao_a_Ciberseguranca.pdf">Introdução à Cibersegurança</a></li>
+  <li><a href="certificados/CCNA_Introducao_as_Redes.pdf">CCNA: Introdução às Redes</a></li>
+  <li><a href="certificados/Fundamentos_do_Hardware_do_Computador.pdf">Fundamentos do Hardware do Computador</a></li>
+  <li><a href="certificados/Python_Essentials_1.pdf">Python Essentials 1</a></li>
+  <li><a href="certificados/Sensibilizacao_para_a_Seguranca_Digital.pdf">Sensibilização para a Segurança Digital</a></li>
+  <li><a href="certificados/JavaScript_Essentials_1.pdf">JavaScript Essentials 1</a></li>
+  <li><a href="certificados/Conexao_Real_Comunicacao_Nao_Violenta.pdf">Conexão real: Comunicação Não Violenta com empatia</a></li>
+  <li><a href="certificados/Lideranca_na_Era_das_Competencias.pdf">Liderança na Era das Competências</a></li>
 </ul>
+
 
 <h2 align="left">📫 Entre em contato</h2>
 
