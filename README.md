@@ -5,7 +5,7 @@
 <p align="left">
   🎓 Estudante de Ciência da Computação.
   <br><br>
-  💻 Tenho experiência prática no desenvolvimento de projetos utilizando Django, além de conhecimentos em Python, JavaScript e C.
+  💻 Tenho experiência prática no desenvolvimento de projetos utilizando Django, além de conhecimentos em Python, JavaScript e CSS.
   <br><br>
   🔐 Possuo conhecimentos práticos em Cibersegurança, com estudos complementares em Redes de Computadores e Hardware.
   <br><br>
